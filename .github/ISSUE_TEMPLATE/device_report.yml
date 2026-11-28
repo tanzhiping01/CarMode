@@ -1,0 +1,43 @@
+name: 机型支持登记
+description: 登记你的手机 / 车机组合能否正常使用
+title: "[机型] "
+labels: ["device"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        登记成功和失败的组合都有价值，会汇总进 [兼容性列表](https://github.com/tanzhiping01/CarMode/blob/main/docs/compatibility.md)。
+  - type: input
+    id: phone
+    attributes:
+      label: 手机型号
+      placeholder: 例如 iPhone 13 / vivo X100 / 小米 14
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: 系统版本
+      placeholder: 例如 iOS 17.2 / OriginOS 4 / HyperOS 1.0
+    validations:
+      required: true
+  - type: input
+    id: car
+    attributes:
+      label: 车机 / 接收端型号
+      placeholder: 例如 比亚迪汉 EV 2022 / 平板 小米 Pad 6
+  - type: dropdown
+    id: result
+    attributes:
+      label: 结果
+      options:
+        - 完全可用
+        - 可用但有瑕疵
+        - 无法使用
+    validations:
+      required: true
+  - type: textarea
+    id: detail
+    attributes:
+      label: 具体情况
+      description: 画面、声音、触控、延迟的表现；有瑕疵请写清在哪一步

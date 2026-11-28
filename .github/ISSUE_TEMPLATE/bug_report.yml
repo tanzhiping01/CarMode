@@ -1,0 +1,85 @@
+name: 问题反馈
+description: 报告安装、投屏、触控、声音等问题
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        请尽量填全，机型信息是定位问题的关键。填之前先看一遍 [常见问题](https://github.com/tanzhiping01/CarMode/blob/main/docs/faq.md)。
+  - type: dropdown
+    id: platform
+    attributes:
+      label: 平台
+      options:
+        - iPhone / iPad
+        - Android
+    validations:
+      required: true
+  - type: input
+    id: phone
+    attributes:
+      label: 手机型号
+      placeholder: 例如 iPhone 14 Pro / 小米 14
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: 系统版本
+      placeholder: 例如 iOS 17.4 / Android 14
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: CarMode 版本
+      placeholder: 例如 iOS 2.5 / Android 2.0
+    validations:
+      required: true
+  - type: dropdown
+    id: output
+    attributes:
+      label: 输出方式
+      options:
+        - 本机显示
+        - 浏览器投屏
+        - 两种都有问题
+    validations:
+      required: true
+  - type: input
+    id: receiver
+    attributes:
+      label: 接收端（投屏时填）
+      placeholder: 车机型号 / 浏览器名称，如「比亚迪汉 自带浏览器」
+  - type: textarea
+    id: symptom
+    attributes:
+      label: 现象
+      description: 具体表现，有报错请贴原文
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤
+      placeholder: |
+        1. 手机开热点
+        2. 车机连热点
+        3. 打开 http://192.168.x.x:8787
+        4. ...
+  - type: checkboxes
+    id: tried
+    attributes:
+      label: 已排查
+      options:
+        - label: 手机与接收端在同一网段
+        - label: 已关闭路由器的 AP 隔离
+        - label: 已允许本地网络权限（iOS）
+        - label: 已换浏览器试过
+        - label: 已看完常见问题
+  - type: textarea
+    id: extra
+    attributes:
+      label: 补充信息
+      description: 截图、日志（应用内可导出）、其他线索
