@@ -5,6 +5,7 @@
 [![platform](https://img.shields.io/badge/platform-iOS%2016.4%2B%20%7C%20Android-blue)](docs/compatibility.md)
 [![version](https://img.shields.io/badge/version-iOS%202.5%20%C2%B7%20Android%202.0-green)](CHANGELOG.md)
 [![license](https://img.shields.io/badge/license-GPL--3.0-orange)](LICENSE)
+[![release](https://img.shields.io/github/v/release/tanzhiping01/CarMode?label=%E4%B8%8B%E8%BD%BD&color=brightgreen)](https://github.com/tanzhiping01/CarMode/releases/latest)
 
 > 本仓库提供**安装包直链下载**与完整说明文档。源码未公开。
 
@@ -44,13 +45,15 @@ CarMode 在手机端直接调用系统自带的**原厂车联**能力，把车�
 
 ## 下载
 
-三个文件都在 [`releases/`](releases) 目录，点开页面右上角 **Download** 按钮即可保存。
+**[→ 打开下载页 Releases](https://github.com/tanzhiping01/CarMode/releases/latest)**
 
 | 文件 | 用途 | 大小 |
 | --- | --- | --- |
-| [CarMode-2.5-ios.ipa](releases/CarMode-2.5-ios.ipa) | iPhone / iPad 安装包（需自签或 TrollStore） | 4.6 MB |
-| [CarMode-2.0-android.apk](releases/CarMode-2.0-android.apk) | Android 安装包 | 6.1 MB |
-| [CarMode-安装教程.pdf](releases/CarMode-安装教程.pdf) | 图文安装教程（加密 PDF，手机端直接打开） | 4.7 MB |
+| [CarMode-2.5-ios.ipa](https://github.com/tanzhiping01/CarMode/releases/download/v2.5/CarMode-2.5-ios.ipa) | iPhone / iPad 安装包（需自签或 TrollStore） | 4.6 MB |
+| [CarMode-2.0-android.apk](https://github.com/tanzhiping01/CarMode/releases/download/v2.5/CarMode-2.0-android.apk) | Android 安装包 | 6.1 MB |
+| [CarMode-安装教程.pdf](https://github.com/tanzhiping01/CarMode/releases/download/v2.5/CarMode-%E5%AE%89%E8%A3%85%E6%95%99%E7%A8%8B.pdf) | 图文安装教程 | 4.7 MB |
+
+仓库内 [`releases/`](releases) 目录有同样的文件，Release 打不开时可以从这里取。
 
 校验值（SHA-256），下载后可自行核对：
 
@@ -129,7 +132,7 @@ CarMode 在手机端直接调用系统自带的**原厂车联**能力，把车�
 
 本仓库是 CarMode 的**发布与文档仓库**：托管安装包、安装说明、兼容性列表、常见问题与更新记录。
 
-安装包放在 [`releases/`](releases) 目录，直接下载即可，不需要注册或跳转。iOS 端因未上架 App Store，需要自行签名安装。
+安装包同时放在 [Releases](https://github.com/tanzhiping01/CarMode/releases/latest) 和仓库内 [`releases/`](releases) 目录，两处文件完全一致，直接下载即可，不需要注册或跳转。iOS 端因未上架 App Store，需要自行签名安装。
 
 应用程序由独立开发者维护。**源码未公开**，本仓库分发的是预编译安装包，不是源码工程；应用随包声明 GPL-3.0，若后续公开源码，将在此仓库同步。
 
