@@ -32,6 +32,22 @@ CarMode 在手机端直接调用系统自带的**原厂车联**能力，把车�
 | 全无线 | 不占用蓝牙通道，蓝牙仍由原厂车联组件处理 |
 | 画质自适应 | 按浏览器窗口尺寸重新适配车联分辨率（2.5 版重点改进） |
 
+## 截图
+
+**① 连接首页** — 打开后先选手机类型，苹果与安卓是两条独立通道，安卓卡上直接标了支持的品牌。
+
+![连接首页](assets/screenshots/01-connect.jpg)
+
+**② 车机端入口** — 车机能装应用就在桌面上直接打开；装不了的车机，用自带浏览器打开手机给出的地址。
+
+![车机端入口](assets/screenshots/02-headunit.jpg)
+
+**③ 投屏后的画面** — 车联界面完整铺在车机大屏上：左侧功能栏、中间导航、右侧音乐与快捷卡片，在车机屏上直接点就能操作。
+
+![投屏画面](assets/screenshots/03-projection.jpg)
+
+> 截图取自实际设备，界面细节可能随版本调整。
+
 ## 支持设备
 
 | 平台 | 版本 | 系统要求 | 安装包 |
@@ -39,7 +55,10 @@ CarMode 在手机端直接调用系统自带的**原厂车联**能力，把车�
 | iPhone / iPad | 2.5 (build 17) | iOS **16.4 及以上**，arm64 | [CarMode-2.5-ios.ipa](releases/CarMode-2.5-ios.ipa) · 4.6 MB |
 | Android | 2.0 | 见 [兼容性说明](docs/compatibility.md) | [CarMode-2.0-android.apk](releases/CarMode-2.0-android.apk) · 6.1 MB |
 
-已支持手机品牌：**iPhone、vivo、OPPO、小米、荣耀**。三星版本随 2.1 发布。
+已支持手机品牌：
+
+- **苹果**：iPhone（走系统 CarPlay 组件）
+- **安卓**：小米 / Redmi、OPPO / 一加 / realme、vivo / iQOO、荣耀、三星
 
 > 前提是手机本身具备原厂车联组件（CarPlay / 厂商车联服务）。CarMode 不创造车联能力，只负责接收与转发。
 
