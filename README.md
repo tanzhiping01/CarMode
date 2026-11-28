@@ -7,7 +7,7 @@
 <p align="center">不用车机，不用盒子。一台手机，直接跑原厂车联。</p>
 
 <p align="center">
-  <a href="docs/compatibility.md"><img src="https://img.shields.io/badge/platform-iOS%2016.4%2B%20%7C%20Android-blue" alt="platform"></a>
+  <a href="docs/compatibility.md"><img src="https://img.shields.io/badge/platform-iOS%2016.4%2B%20%7C%20Android%2013%2B-blue" alt="platform"></a>
   <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/version-iOS%202.5%20%C2%B7%20Android%202.0-green" alt="version"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-GPL--3.0-orange" alt="license"></a>
   <a href="https://github.com/tanzhiping01/CarMode/releases/latest"><img src="https://img.shields.io/github/v/release/tanzhiping01/CarMode?label=%E4%B8%8B%E8%BD%BD&color=brightgreen" alt="下载"></a>
@@ -59,7 +59,9 @@ CarMode 在手机端直接调用系统自带的**原厂车联**能力，把车�
 | 平台 | 版本 | 系统要求 | 安装包 |
 | --- | --- | --- | --- |
 | iPhone / iPad | 2.5 (build 17) | iOS **16.4 及以上**，arm64 | [CarMode-2.5-ios.ipa](releases/CarMode-2.5-ios.ipa) · 4.6 MB |
-| Android | 2.0 | 见 [兼容性说明](docs/compatibility.md) | [CarMode-2.0-android.apk](releases/CarMode-2.0-android.apk) · 6.1 MB |
+| Android | 2.0 | **Android 13 及以上**（API 33），arm64-v8a | [CarMode-2.0-android.apk](releases/CarMode-2.0-android.apk) · 6.1 MB |
+
+> 两个平台的系统门槛都写死在安装包里：iOS 最低 16.4，Android 最低 API 33（对应 Android 13）。低于这个版本装不上，不是配置问题。
 
 已支持手机品牌：
 

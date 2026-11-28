@@ -4,8 +4,19 @@
 
 | 平台 | 版本 | 系统要求 | 架构 |
 | --- | --- | --- | --- |
-| iPhone / iPad | 2.5 (build 17) | iOS 16.4+ | arm64 |
-| Android | 2.0 | 以安装包提示为准 | arm64-v8a |
+| iPhone / iPad | 2.5 (build 17) | **iOS 16.4 及以上** | arm64 |
+| Android | 2.0（versionCode 146） | **Android 13 及以上**（API 33） | arm64-v8a |
+
+两个平台的最低版本都写在安装包的清单里，是硬门槛：
+
+| 项目 | iOS | Android |
+| --- | --- | --- |
+| 最低系统 | iOS 16.4 | API 33 / Android 13 |
+| 目标系统 | iOS SDK 27.2（Xcode 27.2） | targetSdk 35 / Android 15 |
+| 架构 | arm64 | arm64-v8a（不支持 32 位 armeabi-v7a） |
+| 安装方式 | TrollStore / 自签 | 直接安装 APK |
+
+系统低于门槛时，iOS 会提示「无法安装此 App」，Android 会提示「应用未安装」或「此应用与您的手机不兼容」——这两种都不是安装包损坏，是版本不够。
 
 ## 手机品牌
 
