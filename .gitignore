@@ -17,10 +17,12 @@ desktop.ini
 *.tmp
 /tmp/
 
-# 安装包与安装介质：本仓库只放文档，不分发二进制
+# 安装包与安装介质：只有 releases/ 下登记过的包才入库，其余一律忽略
 *.apk
 *.ipa
 *.aab
 *.dmg
 *.exe
 *.msi
+!releases/*.apk
+!releases/*.ipa

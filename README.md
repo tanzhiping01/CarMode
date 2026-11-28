@@ -6,7 +6,7 @@
 [![version](https://img.shields.io/badge/version-iOS%202.5%20%C2%B7%20Android%202.0-green)](CHANGELOG.md)
 [![license](https://img.shields.io/badge/license-GPL--3.0-orange)](LICENSE)
 
-> **文档仓库**：只放说明与兼容性信息，不含安装包，也不含源码。安装包请向开发者获取。
+> 本仓库提供**安装包直链下载**与完整说明文档。源码未公开。
 
 CarMode 在手机端直接调用系统自带的**原厂车联**能力，把车联画面显示在手机上，或者无线投到同一局域网内的**车机浏览器**。
 
@@ -35,18 +35,41 @@ CarMode 在手机端直接调用系统自带的**原厂车联**能力，把车�
 
 | 平台 | 版本 | 系统要求 | 安装包 |
 | --- | --- | --- | --- |
-| iPhone / iPad | 2.5 (build 17) | iOS **16.4 及以上**，arm64 | 向开发者获取 |
-| Android | 2.0 | 见 [兼容性说明](docs/compatibility.md) | 向开发者获取 |
+| iPhone / iPad | 2.5 (build 17) | iOS **16.4 及以上**，arm64 | [CarMode-2.5-ios.ipa](releases/CarMode-2.5-ios.ipa) · 4.6 MB |
+| Android | 2.0 | 见 [兼容性说明](docs/compatibility.md) | [CarMode-2.0-android.apk](releases/CarMode-2.0-android.apk) · 6.1 MB |
 
 已支持手机品牌：**iPhone、vivo、OPPO、小米、荣耀**。三星版本随 2.1 发布。
 
 > 前提是手机本身具备原厂车联组件（CarPlay / 厂商车联服务）。CarMode 不创造车联能力，只负责接收与转发。
 
+## 下载
+
+三个文件都在 [`releases/`](releases) 目录，点开页面右上角 **Download** 按钮即可保存。
+
+| 文件 | 用途 | 大小 |
+| --- | --- | --- |
+| [CarMode-2.5-ios.ipa](releases/CarMode-2.5-ios.ipa) | iPhone / iPad 安装包（需自签或 TrollStore） | 4.6 MB |
+| [CarMode-2.0-android.apk](releases/CarMode-2.0-android.apk) | Android 安装包 | 6.1 MB |
+| [CarMode-安装教程.pdf](releases/CarMode-安装教程.pdf) | 图文安装教程（加密 PDF，手机端直接打开） | 4.7 MB |
+
+校验值（SHA-256），下载后可自行核对：
+
+```
+82a008521cb3da9b5918a15ef0f81f57cfa2d8f0cffeb28e4c6f110c44f1677b  CarMode-2.0-android.apk
+88c487cde8a9c5193d643fb86b95aa2edc0d8a4d9297c7902a8539941a957e90  CarMode-2.5-ios.ipa
+656f5288becb2555368b08cd7b19c7af6677fbe4cdd3fba52cf3652a98f99bae  CarMode-安装教程.pdf
+```
+
+**装之前先看两件事**
+
+- iOS 端未上架 App Store，需要自签（Sideloadly / AltStore / 爱思助手）或用 TrollStore，签名过期后要重新装
+- Android 端为侧载包，安装时系统会提示「未知来源」与「Play 保护机制」，允许后继续即可
+
 ## 快速开始
 
 **iOS**
 
-1. 从开发者处获取 `CarMode-*.ipa`
+1. 下载 [CarMode-2.5-ios.ipa](releases/CarMode-2.5-ios.ipa)
 2. 用 TrollStore 安装，或用 Sideloadly / AltStore / 爱思助手自签安装
 3. 首次启动授予局域网权限
 
@@ -54,7 +77,7 @@ CarMode 在手机端直接调用系统自带的**原厂车联**能力，把车�
 
 **Android**
 
-1. 从开发者处获取 `CarMode-*.apk`
+1. 下载 [CarMode-2.0-android.apk](releases/CarMode-2.0-android.apk)
 2. 允许「安装未知来源应用」后安装
 3. 首次启动按提示授予通知与网络权限
 
@@ -104,11 +127,11 @@ CarMode 在手机端直接调用系统自带的**原厂车联**能力，把车�
 
 ## 关于本仓库
 
-本仓库是 CarMode 的**文档仓库**：托管安装说明、兼容性列表、常见问题与更新记录。
+本仓库是 CarMode 的**发布与文档仓库**：托管安装包、安装说明、兼容性列表、常见问题与更新记录。
 
-**不提供安装包下载**。安装包请通过应用内 `设置 → 联系客服` 的企业微信向开发者获取；本仓库不分发二进制，也不代表官方发布渠道。
+安装包放在 [`releases/`](releases) 目录，直接下载即可，不需要注册或跳转。iOS 端因未上架 App Store，需要自行签名安装。
 
-应用程序由独立开发者维护。源码未公开，因此本仓库不构成开源软件的分发；若后续公开源码，将在此仓库同步，并沿用 GPL-3.0 许可。
+应用程序由独立开发者维护。**源码未公开**，本仓库分发的是预编译安装包，不是源码工程；应用随包声明 GPL-3.0，若后续公开源码，将在此仓库同步。
 
 - 遇到问题：[提交 Issue](https://github.com/tanzhiping01/CarMode/issues)
 - 想知道某机型能不能用：[机型支持登记](https://github.com/tanzhiping01/CarMode/issues/new?template=device_report.yml)
