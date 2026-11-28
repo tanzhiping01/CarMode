@@ -1,13 +1,19 @@
-# CarMode
+<p align="center">
+  <img src="assets/icon.png" width="96" alt="CarMode">
+</p>
 
-> 不用车机，不用盒子。一台手机，直接跑原厂车联。
+<h1 align="center">CarMode</h1>
 
-[![platform](https://img.shields.io/badge/platform-iOS%2016.4%2B%20%7C%20Android-blue)](docs/compatibility.md)
-[![version](https://img.shields.io/badge/version-iOS%202.5%20%C2%B7%20Android%202.0-green)](CHANGELOG.md)
-[![license](https://img.shields.io/badge/license-GPL--3.0-orange)](LICENSE)
-[![release](https://img.shields.io/github/v/release/tanzhiping01/CarMode?label=%E4%B8%8B%E8%BD%BD&color=brightgreen)](https://github.com/tanzhiping01/CarMode/releases/latest)
+<p align="center">不用车机，不用盒子。一台手机，直接跑原厂车联。</p>
 
-> 本仓库提供**安装包直链下载**与完整说明文档。源码未公开。
+<p align="center">
+  <a href="docs/compatibility.md"><img src="https://img.shields.io/badge/platform-iOS%2016.4%2B%20%7C%20Android-blue" alt="platform"></a>
+  <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/version-iOS%202.5%20%C2%B7%20Android%202.0-green" alt="version"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-GPL--3.0-orange" alt="license"></a>
+  <a href="https://github.com/tanzhiping01/CarMode/releases/latest"><img src="https://img.shields.io/github/v/release/tanzhiping01/CarMode?label=%E4%B8%8B%E8%BD%BD&color=brightgreen" alt="下载"></a>
+</p>
+
+<p align="center"><sub>本仓库提供安装包直链下载与完整说明文档，源码未公开。</sub></p>
 
 CarMode 在手机端直接调用系统自带的**原厂车联**能力，把车联画面显示在手机上，或者无线投到同一局域网内的**车机浏览器**。
 
