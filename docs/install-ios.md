@@ -4,7 +4,7 @@
 
 - 设备：iPhone 或 iPad，**arm64**
 - 系统：**iOS 16.4 及以上**
-- 安装包：[`CarMode-2.5-ios.ipa`](../releases/CarMode-2.5-ios.ipa)（4.6 MB）
+- 安装包：[`CarMode-3.0-ios.ipa`](../releases/CarMode-3.0-ios.ipa)（4.6 MB）
 
 CarMode 未上架 App Store，属于侧载应用。两条路可选：**TrollStore**（一次安装长期有效）或**自签名**（7 天需重签）。
 

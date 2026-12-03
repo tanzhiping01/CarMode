@@ -8,24 +8,25 @@
 
 <p align="center">
   <a href="docs/compatibility.md"><img src="https://img.shields.io/badge/platform-iOS%2016.4%2B%20%7C%20Android%2013%2B-blue" alt="platform"></a>
-  <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/version-iOS%202.5%20%C2%B7%20Android%202.0-green" alt="version"></a>
+  <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/version-iOS%203.0%20%C2%B7%20Android%203.0-green" alt="version"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-GPL--3.0-orange" alt="license"></a>
   <a href="https://github.com/tanzhiping01/CarMode/releases/latest"><img src="https://img.shields.io/github/v/release/tanzhiping01/CarMode?label=%E4%B8%8B%E8%BD%BD&color=brightgreen" alt="下载"></a>
 </p>
 
 <p align="center"><sub>本仓库提供安装包直链下载与完整说明文档，源码未公开。</sub></p>
 
-CarMode 在手机端直接调用系统自带的**原厂车联**能力，把车联画面显示在手机上，或者无线投到同一局域网内的**车机浏览器**。
+CarMode 在手机端直接调用系统自带的**原厂车联**能力，把车联画面送到三个地方：手机自己的屏幕、同一局域网内的**车机浏览器**、以及支持无线 CarPlay 的**车机大屏**。
 
 它不做屏幕镜像，也不模拟车机桌面——显示的是手机原厂车联输出的真实画面。
 
-## 三个使用场景
+## 四个使用场景
 
 | 场景 | 做法 |
 | --- | --- |
 | **没有车机** | 手机自己当车机，直接在手机屏幕上用车联界面 |
 | **车机装不了软件** | 用车机自带浏览器当显示屏，车机上不装任何东西 |
 | **原车不支持手机互联** | 手机跑车联，浏览器负责显示，绕开原车限制 |
+| **原车只有无线 CarPlay** | 3.0 起安卓手机也能连：手机按 CarPlay 协议把画面送进车机，车机以为接的是一台 iPhone |
 
 ## 功能
 
@@ -33,10 +34,11 @@ CarMode 在手机端直接调用系统自带的**原厂车联**能力，把车�
 | --- | --- |
 | 本机显示 | 手机屏幕直接显示原厂车联界面，支持单指触控 |
 | 浏览器无线投屏 | 2.0 新增。同一局域网内，车机浏览器打开地址即可接收，无需在车机安装任何应用 |
+| **无线 CarPlay 输出** | **3.0 新增（Android）**。手机与车机蓝牙配对后，按无线 CarPlay 协议把画面送进车机，车机端不用装任何东西 |
 | 触控回传 | 在车机屏幕上点击，操作的是手机里的车联界面 |
 | 音频输出 | 车机端播放互联音频与导航播报；浏览器限制自动播放时可手动开启声音 |
 | 全无线 | 不占用蓝牙通道，蓝牙仍由原厂车联组件处理 |
-| 画质自适应 | 按浏览器窗口尺寸重新适配车联分辨率（2.5 版重点改进） |
+| 画质自适应 | 按接收端窗口尺寸重新适配车联分辨率（2.5 起，3.0 继续沿用） |
 
 ## 截图
 
@@ -64,8 +66,8 @@ CarMode 在手机端直接调用系统自带的**原厂车联**能力，把车�
 
 | 平台 | 版本 | 系统要求 | 安装包 |
 | --- | --- | --- | --- |
-| iPhone / iPad | 2.5 (build 17) | iOS **16.4 及以上**，arm64 | [CarMode-2.5-ios.ipa](releases/CarMode-2.5-ios.ipa) · 4.6 MB |
-| Android | 2.0 | **Android 13 及以上**（API 33），arm64-v8a | [CarMode-2.0-android.apk](releases/CarMode-2.0-android.apk) · 6.1 MB |
+| iPhone / iPad | 3.0 (build 19) | iOS **16.4 及以上**，arm64 | [CarMode-3.0-ios.ipa](releases/CarMode-3.0-ios.ipa) · 4.6 MB |
+| Android | 3.0（versionCode 165） | **Android 13 及以上**（API 33），arm64-v8a | [CarMode-3.0-android.apk](releases/CarMode-3.0-android.apk) · 8.1 MB |
 
 > 两个平台的系统门槛都写死在安装包里：iOS 最低 16.4，Android 最低 API 33（对应 Android 13）。低于这个版本装不上，不是配置问题。
 
@@ -82,17 +84,17 @@ CarMode 在手机端直接调用系统自带的**原厂车联**能力，把车�
 
 | 文件 | 用途 | 大小 |
 | --- | --- | --- |
-| [CarMode-2.5-ios.ipa](https://github.com/tanzhiping01/CarMode/releases/download/v2.5/CarMode-2.5-ios.ipa) | iPhone / iPad 安装包（需自签或 TrollStore） | 4.6 MB |
-| [CarMode-2.0-android.apk](https://github.com/tanzhiping01/CarMode/releases/download/v2.5/CarMode-2.0-android.apk) | Android 安装包 | 6.1 MB |
-| [CarMode-Install-Guide.pdf](https://github.com/tanzhiping01/CarMode/releases/download/v2.5/CarMode-Install-Guide.pdf) | 图文安装教程（仓库内文件名为 `CarMode-安装教程.pdf`） | 4.7 MB |
+| [CarMode-3.0-ios.ipa](https://github.com/tanzhiping01/CarMode/releases/download/v3.0/CarMode-3.0-ios.ipa) | iPhone / iPad 安装包（需自签或 TrollStore） | 4.6 MB |
+| [CarMode-3.0-android.apk](https://github.com/tanzhiping01/CarMode/releases/download/v3.0/CarMode-3.0-android.apk) | Android 安装包 | 8.1 MB |
+| [CarMode-Install-Guide.pdf](https://github.com/tanzhiping01/CarMode/releases/download/v3.0/CarMode-Install-Guide.pdf) | 图文安装教程（2.0 时期整理，签名与安装步骤仍适用） | 4.7 MB |
 
-仓库内 [`releases/`](releases) 目录有同样的文件，Release 打不开时可以从这里取。
+仓库内 [`releases/`](releases) 目录有同样的文件，Release 打不开时可以从这里取。**旧版本（iOS 2.5 / Android 2.0）仍在 [v2.5 Release](https://github.com/tanzhiping01/CarMode/releases/tag/v2.5)，链接不会失效。**
 
 校验值（SHA-256），下载后可自行核对：
 
 ```
-82a008521cb3da9b5918a15ef0f81f57cfa2d8f0cffeb28e4c6f110c44f1677b  CarMode-2.0-android.apk
-88c487cde8a9c5193d643fb86b95aa2edc0d8a4d9297c7902a8539941a957e90  CarMode-2.5-ios.ipa
+d74992378ef5d01c99f6085e18415a428713569aa16f747bece082fb719f2916  CarMode-3.0-android.apk
+cf9065178513803c1eba8cb7fd4793d39c2661c52e396c6f17d5c791f66500b5  CarMode-3.0-ios.ipa
 656f5288becb2555368b08cd7b19c7af6677fbe4cdd3fba52cf3652a98f99bae  CarMode-安装教程.pdf
 ```
 
@@ -105,7 +107,7 @@ CarMode 在手机端直接调用系统自带的**原厂车联**能力，把车�
 
 **iOS**
 
-1. 下载 [CarMode-2.5-ios.ipa](releases/CarMode-2.5-ios.ipa)
+1. 下载 [CarMode-3.0-ios.ipa](releases/CarMode-3.0-ios.ipa)
 2. 用 TrollStore 安装，或用 Sideloadly / AltStore / 爱思助手自签安装
 3. 首次启动授予局域网权限
 
@@ -113,9 +115,9 @@ CarMode 在手机端直接调用系统自带的**原厂车联**能力，把车�
 
 **Android**
 
-1. 下载 [CarMode-2.0-android.apk](releases/CarMode-2.0-android.apk)
+1. 下载 [CarMode-3.0-android.apk](releases/CarMode-3.0-android.apk)
 2. 允许「安装未知来源应用」后安装
-3. 首次启动按提示授予通知与网络权限
+3. 首次启动按提示授予通知、蓝牙与附近设备权限
 
 详见 [Android 安装说明](docs/install-android.md)
 
@@ -127,17 +129,29 @@ CarMode 在手机端直接调用系统自带的**原厂车联**能力，把车�
 
 详见 [浏览器投屏说明](docs/browser-projection.md)
 
+**投到无线 CarPlay 车机（Android 3.0）**
+
+1. 手机蓝牙与车机完成配对（先在系统设置里配对，配对不等于已连接）
+2. CarMode 首页点「开始连接」，输出方式选**无线 CarPlay**
+3. 同时在车机上打开无线 CarPlay，按提示确认
+4. 手机弹出 WLAN 连接提示时确认，或手动点选车机热点 → 车机大屏出现车联画面
+
+详见 [无线 CarPlay 说明](docs/wireless-carplay.md)
+
 ## 工作原理
 
 ```
 原厂车联组件 ──H.264 / Opus──▶ CarMode（手机）
                                    │
-                          WebRTC DataChannel
-                          DTLS-SRTP 加密
-                                   │
-                                   ▼
-                        浏览器（车机 / 平板 / 电脑）
-                        触控事件 ──▶ 回传手机
+        ┌──────────────────────────┴──────────────────────────┐
+        │                                                     │
+  浏览器通道                                            无线 CarPlay 通道
+  WebRTC DataChannel · TCP 8787                         蓝牙 iAP2 交换连接信息
+  DTLS-SRTP 加密                                        车机热点 · AirPlay 传输
+        │                                                     │
+        ▼                                                     ▼
+  浏览器（车机 / 平板 / 电脑）                        支持无线 CarPlay 的车机
+  触控事件 ──▶ 回传手机                              触控事件 ──▶ 回传手机
 ```
 
 - 视频为 H.264，音频为 Opus，经 RTP 打包后在 WebRTC DataChannel 上传输
@@ -145,6 +159,7 @@ CarMode 在手机端直接调用系统自带的**原厂车联**能力，把车�
 - 触控采用单指事件回传，车机屏幕点击即操作手机侧车联界面
 - **无云中转、无 STUN / TURN 服务器**，全部流量在同一局域网内
 - 音视频经 DTLS-SRTP 加密；HTTP 页面、接入凭据与会话信令为局域网明文，建议在可信热点下使用
+- 无线 CarPlay 通道由蓝牙先交换连接信息（iAP2），随后手机加入车机热点，画面按 AirPlay 协议送到车机；链路同样是手机与车机直连，不经过服务器
 
 ## 隐私
 
@@ -158,6 +173,8 @@ CarMode 在手机端直接调用系统自带的**原厂车联**能力，把车�
 - 仅支持 **arm64** 设备
 - 同一时间只允许**一个浏览器**接收；换接收端需先在手机结束投屏
 - 手机必须存在原厂车联组件，缺组件的机型无法使用
+- **无线 CarPlay 输出只有 Android 3.0 提供**，且要求车机本身支持**无线** CarPlay（只支持有线 CarPlay 的车机不行）
+- 无线 CarPlay 需要手机与车机先完成蓝牙配对；车机若已连着别的 iPhone，要先在车机上断开
 - 部分车机浏览器不支持自动播放，需要手动点一次「开启声音」
 - 局域网质量决定延迟；跨网段、AP 隔离、企业网络通常会连不上
 
