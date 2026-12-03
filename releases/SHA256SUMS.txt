@@ -1,3 +1,5 @@
+# CarMode 3.0 SHA-256
+# 仓库内 PDF 名为 CarMode-安装教程.pdf，Release 资产名为 CarMode-Install-Guide.pdf（同一文件）
 d74992378ef5d01c99f6085e18415a428713569aa16f747bece082fb719f2916  CarMode-3.0-android.apk
 cf9065178513803c1eba8cb7fd4793d39c2661c52e396c6f17d5c791f66500b5  CarMode-3.0-ios.ipa
-656f5288becb2555368b08cd7b19c7af6677fbe4cdd3fba52cf3652a98f99bae  CarMode-安装教程.pdf
+656f5288becb2555368b08cd7b19c7af6677fbe4cdd3fba52cf3652a98f99bae  CarMode-Install-Guide.pdf

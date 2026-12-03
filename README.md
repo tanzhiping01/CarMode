@@ -86,7 +86,7 @@ CarMode 在手机端直接调用系统自带的**原厂车联**能力，把车�
 | --- | --- | --- |
 | [CarMode-3.0-ios.ipa](https://github.com/tanzhiping01/CarMode/releases/download/v3.0/CarMode-3.0-ios.ipa) | iPhone / iPad 安装包（需自签或 TrollStore） | 4.6 MB |
 | [CarMode-3.0-android.apk](https://github.com/tanzhiping01/CarMode/releases/download/v3.0/CarMode-3.0-android.apk) | Android 安装包 | 8.1 MB |
-| [CarMode-Install-Guide.pdf](https://github.com/tanzhiping01/CarMode/releases/download/v3.0/CarMode-Install-Guide.pdf) | 图文安装教程（2.0 时期整理，签名与安装步骤仍适用） | 4.7 MB |
+| [CarMode-Install-Guide.pdf](https://github.com/tanzhiping01/CarMode/releases/download/v3.0/CarMode-Install-Guide.pdf) | 图文安装教程（2.0 时期整理，签名与安装步骤仍适用；仓库内名为 `CarMode-安装教程.pdf`） | 4.7 MB |
 
 仓库内 [`releases/`](releases) 目录有同样的文件，Release 打不开时可以从这里取。**旧版本（iOS 2.5 / Android 2.0）仍在 [v2.5 Release](https://github.com/tanzhiping01/CarMode/releases/tag/v2.5)，链接不会失效。**
 
